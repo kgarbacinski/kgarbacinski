@@ -287,9 +287,27 @@
   "miguelestradam3",
   "imsoroban",
   "shuhuNB515",
-  "BenjaminLee-tech"
+  "BenjaminLee-tech",
+  "MRez321",
+  "tranhoangtu-it",
+  "samiksha2644"
  ],
  "recent": [
+  {
+   "login": "MRez321",
+   "id": 120497920,
+   "at": "2026-12-02"
+  },
+  {
+   "login": "tranhoangtu-it",
+   "id": 175955013,
+   "at": "2026-12-02"
+  },
+  {
+   "login": "samiksha2644",
+   "id": 185956819,
+   "at": "2026-12-02"
+  },
   {
    "login": "BenjaminLee-tech",
    "id": 311366625,
@@ -394,21 +412,6 @@
    "login": "david1-p",
    "id": 194375998,
    "at": "2026-11-20"
-  },
-  {
-   "login": "giovanniclima",
-   "id": 72337417,
-   "at": "2026-11-19"
-  },
-  {
-   "login": "Sadra138456",
-   "id": 162758424,
-   "at": "2026-11-19"
-  },
-  {
-   "login": "gubidonius",
-   "id": 19948668,
-   "at": "2026-11-18"
   }
  ],
  "history": {
@@ -460,6 +463,7 @@
   "2026-11-27": 239,
   "2026-11-28": 242,
   "2026-11-29": 243,
-  "2026-11-30": 244
+  "2026-11-30": 244,
+  "2026-12-02": 246
  }
 }
