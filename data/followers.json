@@ -295,9 +295,21 @@
   "jomada88",
   "yucOx",
   "fly233338",
-  "ash-ftw"
+  "ash-ftw",
+  "jason-wolff",
+  "sebastiananosh"
  ],
  "recent": [
+  {
+   "login": "jason-wolff",
+   "id": 87310819,
+   "at": "2026-12-06"
+  },
+  {
+   "login": "sebastiananosh",
+   "id": 350416590,
+   "at": "2026-12-06"
+  },
   {
    "login": "ash-ftw",
    "id": 194992824,
@@ -342,11 +354,6 @@
    "login": "BenjaminLee-tech",
    "id": 311366625,
    "at": "2026-11-30"
-  },
-  {
-   "login": "sugatoray",
-   "id": 10201242,
-   "at": "2026-11-28"
   },
   {
    "login": "dansonofbass",
@@ -412,11 +419,6 @@
    "login": "sohailshk",
    "id": 122166523,
    "at": "2026-11-23"
-  },
-  {
-   "login": "Mayveskii",
-   "id": 223242119,
-   "at": "2026-11-23"
   }
  ],
  "history": {
@@ -472,6 +474,7 @@
   "2026-12-02": 246,
   "2026-12-03": 248,
   "2026-12-04": 249,
-  "2026-12-05": 250
+  "2026-12-05": 250,
+  "2026-12-06": 252
  }
 }
