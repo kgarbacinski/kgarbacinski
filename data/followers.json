@@ -328,9 +328,33 @@
   "NHTanvir",
   "takaokensei",
   "OlegUshakov-pl",
-  "SHANip9"
+  "SHANip9",
+  "kresnapandu",
+  "pritpatel2412",
+  "abel-kv",
+  "7mertyavuz"
  ],
  "recent": [
+  {
+   "login": "kresnapandu",
+   "id": 118574654,
+   "at": "2026-12-25"
+  },
+  {
+   "login": "pritpatel2412",
+   "id": 148608375,
+   "at": "2026-12-25"
+  },
+  {
+   "login": "abel-kv",
+   "id": 205727456,
+   "at": "2026-12-25"
+  },
+  {
+   "login": "7mertyavuz",
+   "id": 223323607,
+   "at": "2026-12-25"
+  },
   {
    "login": "NHTanvir",
    "id": 36070006,
@@ -430,26 +454,6 @@
    "login": "rithvik-708",
    "id": 308269939,
    "at": "2026-12-12"
-  },
-  {
-   "login": "javyxu",
-   "id": 22185273,
-   "at": "2026-12-11"
-  },
-  {
-   "login": "EyobelG",
-   "id": 231111184,
-   "at": "2026-12-11"
-  },
-  {
-   "login": "acemaster0625",
-   "id": 330245145,
-   "at": "2026-12-11"
-  },
-  {
-   "login": "JimmyWarner9",
-   "id": 150591186,
-   "at": "2026-12-10"
   }
  ],
  "history": {
@@ -523,6 +527,7 @@
   "2026-12-21": 260,
   "2026-12-22": 262,
   "2026-12-23": 264,
-  "2026-12-24": 267
+  "2026-12-24": 267,
+  "2026-12-25": 271
  }
 }
