@@ -337,9 +337,33 @@
   "Unknown420-alt",
   "k9ddo",
   "SantheepG",
-  "NaCr05"
+  "NaCr05",
+  "naztekinalp",
+  "sb2lit",
+  "marciofelicioo",
+  "akintolaoluwagbenga62-ship-it"
  ],
  "recent": [
+  {
+   "login": "naztekinalp",
+   "id": 28827905,
+   "at": "2026-12-30"
+  },
+  {
+   "login": "sb2lit",
+   "id": 74366544,
+   "at": "2026-12-30"
+  },
+  {
+   "login": "marciofelicioo",
+   "id": 94942168,
+   "at": "2026-12-30"
+  },
+  {
+   "login": "akintolaoluwagbenga62-ship-it",
+   "id": 256328857,
+   "at": "2026-12-30"
+  },
   {
    "login": "SantheepG",
    "id": 86246570,
@@ -439,26 +463,6 @@
    "login": "fartmonarch",
    "id": 110595049,
    "at": "2026-12-20"
-  },
-  {
-   "login": "WangJinyangX",
-   "id": 166300169,
-   "at": "2026-12-19"
-  },
-  {
-   "login": "memoona64",
-   "id": 200812152,
-   "at": "2026-12-19"
-  },
-  {
-   "login": "mertkayacs",
-   "id": 47145541,
-   "at": "2026-12-16"
-  },
-  {
-   "login": "Dejmenek",
-   "id": 83865666,
-   "at": "2026-12-16"
   }
  ],
  "history": {
@@ -537,6 +541,7 @@
   "2026-12-26": 273,
   "2026-12-27": 273,
   "2026-12-28": 273,
-  "2026-12-29": 274
+  "2026-12-29": 274,
+  "2026-12-30": 278
  }
 }
