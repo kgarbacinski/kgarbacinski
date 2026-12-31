@@ -341,9 +341,15 @@
   "naztekinalp",
   "sb2lit",
   "marciofelicioo",
-  "akintolaoluwagbenga62-ship-it"
+  "akintolaoluwagbenga62-ship-it",
+  "rudra00434"
  ],
  "recent": [
+  {
+   "login": "rudra00434",
+   "id": 207888512,
+   "at": "2026-12-31"
+  },
   {
    "login": "naztekinalp",
    "id": 28827905,
@@ -408,11 +414,6 @@
    "login": "7mertyavuz",
    "id": 223323607,
    "at": "2026-12-25"
-  },
-  {
-   "login": "NHTanvir",
-   "id": 36070006,
-   "at": "2026-12-24"
   },
   {
    "login": "takaokensei",
@@ -542,6 +543,7 @@
   "2026-12-27": 273,
   "2026-12-28": 273,
   "2026-12-29": 274,
-  "2026-12-30": 278
+  "2026-12-30": 278,
+  "2026-12-31": 278
  }
 }
