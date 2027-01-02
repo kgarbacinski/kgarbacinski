@@ -343,9 +343,15 @@
   "marciofelicioo",
   "akintolaoluwagbenga62-ship-it",
   "rudra00434",
-  "PradeepSomannavar"
+  "PradeepSomannavar",
+  "tanxang"
  ],
  "recent": [
+  {
+   "login": "tanxang",
+   "id": 334624260,
+   "at": "2027-01-02"
+  },
   {
    "login": "PradeepSomannavar",
    "id": 228506529,
@@ -460,11 +466,6 @@
    "login": "AnantPratap-Singh",
    "id": 122474943,
    "at": "2026-12-22"
-  },
-  {
-   "login": "One0",
-   "id": 1220100,
-   "at": "2026-12-21"
   }
  ],
  "history": {
@@ -546,6 +547,7 @@
   "2026-12-29": 274,
   "2026-12-30": 278,
   "2026-12-31": 278,
-  "2027-01-01": 279
+  "2027-01-01": 279,
+  "2027-01-02": 279
  }
 }
